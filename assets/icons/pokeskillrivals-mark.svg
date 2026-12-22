@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
-  <title id="title">PokeSkillRivals</title>
-  <defs>
-    <linearGradient id="shell" x1=".08" y1=".08" x2=".92" y2=".92">
-      <stop stop-color="#9bffdf"/>
-      <stop offset="1" stop-color="#43cdb8"/>
-    </linearGradient>
-  </defs>
-  <path d="M32 3 57 17v30L32 61 7 47V17Z" fill="#10152c" stroke="url(#shell)" stroke-width="3"/>
-  <path d="M15 35c7-13 13 13 21 0s12 10 15-2" fill="none" stroke="#71f1d1" stroke-linecap="round" stroke-width="5"/>
-  <path d="m38 12 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#ffd36d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+  <title id="title">PokeSkillRivals pixel capture orb</title>
+  <path fill="#09142f" d="M20 2h24v4h8v8h6v12h4v12h-4v12h-6v8h-8v4H20v-4h-8v-8H6V38H2V26h4V14h6V6h8Z"/>
+  <path fill="#f04d58" d="M20 6h24v4h8v8h6v10H6V18h6v-8h8Z"/>
+  <path fill="#ff8b6e" d="M18 11h8v4h-8zM42 15h5v4h-5z"/>
+  <path fill="#f5ead3" d="M6 28h52v10h-4v8h-6v8h-8v4H20v-4h-8v-8H6z"/>
+  <path fill="#111b39" d="M6 26h52v12H6z"/>
+  <path fill="#40d7ca" d="M24 26h16v12H24z"/>
+  <path fill="#f5ead3" d="M27 28h10v8H27z"/>
+  <path fill="#69e4d3" d="M30 30h4v4h-4z"/>
+  <path fill="#ffd36d" d="M48 8h4v4h-4zM10 44h4v4h-4zM44 52h4v4h-4z"/>
 </svg>

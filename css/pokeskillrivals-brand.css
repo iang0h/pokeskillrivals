@@ -5,7 +5,47 @@
   width: 42px;
   height: 42px;
   object-fit: contain;
+  image-rendering: pixelated;
   filter: drop-shadow(0 3px 7px rgba(0, 0, 0, .38));
+}
+
+.psr-hub-link {
+  position: fixed;
+  z-index: 2147483646;
+  top: max(10px, env(safe-area-inset-top));
+  left: max(10px, env(safe-area-inset-left));
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 10px 5px 6px;
+  border: 2px solid #58dcca;
+  border-radius: 5px;
+  background: rgba(9, 20, 47, .94);
+  box-shadow: 0 3px 0 #050b1d, 0 8px 20px rgba(0, 0, 0, .35);
+  color: #f4ead1;
+  font: 700 12px/1 var(--font, "Pixelify Sans", monospace);
+  letter-spacing: .045em;
+  text-decoration: none;
+  text-shadow: 0 2px 0 #071127;
+  transition: transform .16s ease, border-color .16s ease, background .16s ease;
+}
+
+.psr-hub-link img {
+  width: 25px;
+  height: 25px;
+  image-rendering: pixelated;
+}
+
+.psr-hub-link:hover {
+  transform: translateY(-2px);
+  border-color: #ffd36d;
+  background: #13264b;
+}
+
+.psr-hub-link:focus-visible {
+  outline: 3px solid #fff4c6;
+  outline-offset: 3px;
 }
 
 #scr-login .logo .pokeskillrivals-mark {
@@ -59,4 +99,5 @@
 
 @media (prefers-reduced-motion: reduce) {
   .boot-in .boot-mark { animation: none; }
+  .psr-hub-link { transition: none; }
 }
