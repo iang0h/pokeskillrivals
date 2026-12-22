@@ -594,7 +594,7 @@ G.OnlineUI = (() => {
     return true;
   }
   function share(nick) {
-    const url = 'https://poketide.com/t/' + encodeURIComponent(nick);
+    const url = 'https://poke.skillrivals.com/t/' + encodeURIComponent(nick);
     if (navigator.share) navigator.share({ title: G.GAME_NAME, url }).catch(() => {});
     else if (navigator.clipboard) navigator.clipboard.writeText(url).then(() => G.UI.toast(G.L('online.copied'), 2500), () => prompt('', url));
     else prompt('', url);

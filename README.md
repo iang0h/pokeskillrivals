@@ -2,11 +2,13 @@
 
 <img src=".github/readme/hero.png" alt="PokéTide — browser auto-battler" width="100%">
 
-**PokéTide by [Mnilax](https://x.com/Mnilax).**
+**PokeSkillRivals is a full source fork of PokéTide. The original gameplay and complete source tree are retained.**
+
+**PokéTide by Mnilax (https://x.com/Mnilax). Original repository: https://github.com/Mnilax/poketide**
 
 **Sprites and portraits: by the SpriteCollab artists, licensed CC BY-NC 4.0 (noncommercial use only; credit the artists). Per-file artist credits: [CREDITS.md](CREDITS.md).**
 
-[**Play at poketide.com**](https://poketide.com) · [Wiki](https://poketide.com/wiki/) · [Make your own game](#make-your-own-game) · [Inside the code](#inside-the-code) · [Run it locally](#run-it-locally)
+[**Play at PokeSkillRivals**](https://poke.skillrivals.com) · [Wiki](https://poke.skillrivals.com/wiki/) · [Make your own game](#make-your-own-game) · [Inside the code](#inside-the-code) · [Run it locally](#run-it-locally)
 
 ![JavaScript](https://img.shields.io/badge/vanilla-JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
 ![No build step](https://img.shields.io/badge/build%20step-none-2ea44f?style=flat-square)

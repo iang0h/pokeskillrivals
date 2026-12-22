@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">PokeSkillRivals</title>
+  <defs>
+    <linearGradient id="shell" x1=".08" y1=".08" x2=".92" y2=".92">
+      <stop stop-color="#9bffdf"/>
+      <stop offset="1" stop-color="#43cdb8"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3 57 17v30L32 61 7 47V17Z" fill="#10152c" stroke="url(#shell)" stroke-width="3"/>
+  <path d="M15 35c7-13 13 13 21 0s12 10 15-2" fill="none" stroke="#71f1d1" stroke-linecap="round" stroke-width="5"/>
+  <path d="m38 12 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#ffd36d"/>
+</svg>

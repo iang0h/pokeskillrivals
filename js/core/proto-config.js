@@ -1,5 +1,5 @@
 // Prototype-0: all tuning and feature gates live here.
-G.GAME_NAME = 'PokéTide';
+G.GAME_NAME = 'PokeSkillRivals';
 // Release label for the integrated candidate; production hotfixes are retained in its ancestry.
 G.PUBLIC_VERSION = '1.49';
 // T132: the one version shown to players (menu badge and Settings > About). The release build writes it into the
@@ -24,7 +24,7 @@ G.UIChoice = {
 if (G.UI_V2_CHOICE === true) G.UI_V2_ENABLED = G.UIChoice.read();
 // 1.2: outside links, one place for the whole game (the Discord invite is permanent, no expiry, no use limit).
 // 27.10 (owner): the official site, mail and Telegram bot; the Contact window names exactly these channels.
-G.LINKS = (bot => Object.freeze({ site: 'https://poketide.com/', mail: '', telegramBot: bot,
+G.LINKS = (bot => Object.freeze({ site: 'https://poke.skillrivals.com/', mail: '', telegramBot: bot,
   telegram: 'https://t.me/' + bot, discord: 'https://discord.gg/6HkrAkzfDB' }))('poketidegame');
 // R16: Kanto and Johto open from the start; region N opens at unlockLevels[N] in region N-1 (and opens gacha banner N).
 // unlockLevel is the 1.0 rule, kept only to accept regions an older save had already reached.

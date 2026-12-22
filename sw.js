@@ -1,5 +1,5 @@
 /* Installable app service worker. Game code uses network-first with cached fallback. Sprites, icons and fonts are cached on demand. External services and /api/ requests bypass this cache. */
-const CODE = 'poketide-proto0-code-v1', ART = 'poketide-proto0-art-v1';
+const CODE = 'pokeskillrivals-code-v1', ART = 'pokeskillrivals-art-v1';
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CODE).then(c => c.addAll(['./', './index.html', './css/style.css', './manifest.webmanifest'])).catch(() => {}));
